@@ -1,8 +1,5 @@
 # 👗 Marketing & Sales Performance For A Fashion E-commerce Brand | Power BI
 
-**Author:** Dan Le
-**Date:** November 2026
-**Tools Used:** Power BI
 
 <img width="2560" height="1440" alt="Cover_Banner_v3" src="https://github.com/user-attachments/assets/10de6505-15ee-48a2-bae8-e3399df7939c" />
 
@@ -141,11 +138,43 @@ This project analyzes the sales and Facebook ads data of a Vietnamese fashion br
 
 
 ### 📌 Key Findings:
-1. **Revenue 4.77B, Profit 195.7M (4.1% margin)** → profitable but thin.
-2. **Ad sales ~3.02B (~63% of revenue)** → heavy dependence on paid ads.
-3. **ROAS 7.67**, with a spike on **day 7 (~21)** → performance is unstable by day.
-4. **394M of 476M budget spent (83%)** → ~82M unused.
-5. **Spend by audience: Lookalike 39%, Open 34%, Retargeting 27%** → most budget goes to cold audiences.
+**1. Revenue and Profit by Week of Month (Ads Sales vs Direct Sales)**
+
+- Ads Sales grew from **123.99M** in week 1 to a peak of **822.68M** in week 4, then dropped to **681.77M** in week 5. Direct Sales increased steadily every week, from **108.78M** to **476.34M**. Overall, Ads Sales contribute **~63%** of total revenue (**4.77bn**).
+
+-> **Paid ads drive most of the growth**, while Direct Sales are the more stable channel.
+
+**2. Total Spend and ROAS by Day**
+
+- Daily ad revenue rises through the month and peaks on **day 30 (~195M)**. ROAS is very low on **days 1–3 (~2–4)**, spikes on **day 7 (~17)**, and then fluctuates around the average of **7.67**.
+
+-> **Ad performance is unstable day to day**; the day-7 spike should be investigated and repeated.
+
+**3. Total Spend for Ads vs Total Budget**
+
+- **394M** of the **476M** budget was spent (**83%**), leaving **~82M** unused.
+
+-> Budget is **planned but not fully used**, so part of it could be moved to high-ROAS campaigns.
+
+**4. Revenue and Profit by Categories**
+
+- **Váy Chiết Eo Xoè (~1.5bn)** and **Áo Tách Set (~1.05bn)** lead revenue, together bringing in **over 50%** of the total. Áo Tách Set shows the **lowest profit** among all categories.
+
+-> Revenue **depends heavily on 2 categories**, and the second-largest one is the least profitable.
+
+**5. ROAS by Campaign**
+
+- The top 3 campaigns reach very high ROAS: **KINO DRESS – Retargeting (101.63)**, **AUDREY SHIRT (95.26)** and **LISA DRESS – Open (82.73)**, far above the average of **7.67**.
+
+-> **Best-selling dresses combined with warm audiences** are the strongest campaign formula.
+
+**6. Total Spend for Ads by Audience**
+
+- **Lookalike 153M (38.9%)**, **Open 134M (34.1%)**, **Retargeting 106M (27.0%)**.
+
+-> Most budget goes to **cold audiences**, even though the top-performing campaign is a Retargeting campaign.
+
+---
 
 ### II. Campaign Analysis
 
@@ -153,11 +182,37 @@ This project analyzes the sales and Facebook ads data of a Vietnamese fashion br
 
 
 ### 📌 Key Findings:
-1. **CPM 77.1K, Cost per Comment + Inbox 34.5K** → each customer conversation costs ~34K.
-2. **Top campaigns reach ROAS 80–100+** (KNO Dress, Audrey Shirt, Lisa Dress) while most stay under ~10 → a few winners carry results.
-3. **Retargeting's share of ad revenue grows over the month** → warm audiences convert better.
-4. **Week 1 is the weakest (ROAS 5.21)**; weeks 3–4 bring the most revenue.
-5. **Many campaigns use <50% of budget while others go >100%** → no clear budget rule.
+**1. Efficiency Metrics (CPM, CPC, CTR, Cost per Cmt+Ib)**
+
+- Ads delivered **5.11M impressions**, **41.6K clicks (CTR 0.82%)** and **11.4K comments + inbox messages**. Average **CPM is 77.14K**, **CPC 9.46K** and **Cost per Cmt+Ib 34.46K**. CPM was only **57.4K in week 1**, then rose through the month.
+
+-> Each customer conversation costs **~34K VND**, and **ads become more expensive** as more campaigns run.
+
+**2. Total Spend vs ROAS by Campaign**
+
+- Campaigns with the highest ROAS (**80–100+**) spend very little, while the biggest spenders (**20M+**) only reach ROAS **~2–5**.
+
+-> **Higher spend does not bring higher return**; budget is concentrated in weak campaigns.
+
+**3. Total Spend for Ads by Day and Audience**
+
+- In the first days, almost all spend goes to **Lookalike**. From mid-month, its share falls to **~20–35%** as **Open** and **Retargeting** grow.
+
+-> The audience mix **changes during the month without a clear plan**.
+
+**4. Number of Campaigns by Budget Segment**
+
+- Active campaigns grow from **~15 to ~35 per day**. On the same day, many campaigns sit **below 50%** of budget while others go **above 100%**.
+
+-> **Budget is not controlled at campaign level**: some campaigns are starved while others overspend.
+
+**5. Campaign Performance Table**
+
+- Week 1 has the **lowest ROAS (5.21)**, with only **23.8M** spent of a **37.6M** budget. Some campaigns (e.g. **TH 25/4 Elegant Aesthetics**) spent **~300K each with zero revenue**.
+
+-> The month **starts weak**, and there is **no rule to stop non-converting campaigns** early.
+
+---
 
 ### III. Product Analysis
 
@@ -165,12 +220,48 @@ This project analyzes the sales and Facebook ads data of a Vietnamese fashion br
 
 
 ### 📌 Key Findings:
-1. **Váy Chiết Eo Xoè and Áo Tách Set** have the highest revenue and ad spend, with average ROAS (~8).
-2. **Áo Tách Set: break-even ROAS 9.78, gap −1.24** → ads on this category lose money.
-3. **Váy Chiết Eo Ôm: ROAS ~22 on ~10M spend** → under-invested.
-4. **Set Váy Áo and Quần Tách Set: ROAS ~4** → budget is wasted.
-5. **Members drive most revenue**; VIP tiers contribute little.
+**1. Revenue, Total Spend and Profit by Week of Month**
+
+- Total spend stays **very close to revenue** every week. Revenue peaks in **week 4**, but profit peaks in **weeks 3 and 5**, and week 2 has the **lowest profit**. Overall margin is only **4.1%** on **3,451 orders** (AOV **~1.38M VND**).
+
+-> **Higher revenue does not mean higher profit**; costs grow as fast as sales.
+
+**2. Ads Sales vs Direct Sales and ROAS by Category**
+
+- **Áo Tách Set** gets **~83%** of its revenue from ads (**~0.88bn** ads vs **~0.18bn** direct). **Váy Chiết Eo Ôm** has the highest ROAS (**~22**), followed by **Váy Suông Xoè (~10)**.
+
+-> Áo Tách Set **depends almost entirely on ads**, while Váy Chiết Eo Ôm sells efficiently with little ad support.
+
+**3. Total Spend vs ROAS by Category**
+
+- **Váy Chiết Eo Xoè (~127M)** and **Áo Tách Set (~103M)** take **~58%** of ad spend but only reach ROAS **~8**. **Váy Chiết Eo Ôm** reaches ROAS **~22** on only **~12M**. **Set Váy Áo (~72M, ROAS ~5.5)** is below average.
+
+-> **Budget is misallocated**: the most efficient category is under-invested, while big budgets go to average or weak ones.
+
+**4. Revenue by Category and Loyalty Status**
+
+- **Membership** customers generate most revenue in every category. **Diamond, Gold, Platinum and Silver VIP** contribute very little.
+
+-> Loyalty tiers are **not yet turning customers into higher-value buyers**.
+
+**5. Product Analysis (Break-even ROAS & Profitability Gap)**
+
+- **Áo Tách Set** needs ROAS **9.78** to break even but has a gap of **−1.24**. Some of its campaigns go much lower (**Fabric for Summer – Open: −6.21**). Portfolio-wide, ROAS **7.67** vs break-even **6.89** leaves a gap of only **+0.78**.
+
+-> Ads on Áo Tách Set **lose money**, and the overall **safety margin is very thin**.
 
 ---
 
 ## 🔎 Final Conclusion & Recommendation
+
+## 🔎 Final Conclusion & Recommendation
+
+| Aspect | Insight | Recommendation |
+|:---:|---|---|
+| **Revenue & Profitability** | - Revenue reached **4.77bn VND** but profit was only **195.67M (4.1% margin)**. Total spend stays **very close to revenue** every week, and ROAS **7.67** is only **+0.78** above break-even (**6.89**). | - Track campaigns by **Profitability Gap**, not ROAS alone.<br>- Set a **minimum ROAS target above break-even** for each category to protect margin. |
+| **Sales Channel** | - **Ads Sales** contribute **~63%** of revenue (**~3.02bn**), while **Direct Sales** grow steadily every week (**108.78M → 476.34M**). Week 1 is the weakest week for both channels. | - **Grow Direct Sales** (repeat customers, organic content) to reduce dependence on paid ads.<br>- **Launch campaigns earlier** to avoid a slow start each month. |
+| **Campaign Performance** | - Top campaigns reach ROAS **80–100+** (**KINO DRESS – Retargeting 101.63**, **AUDREY SHIRT 95.26**), while the biggest spenders (**20M+**) only reach ROAS **~2–5**. Some campaigns spent **~300K with zero revenue**. | - **Replicate winning campaigns** (best-selling dresses + warm audiences).<br>- **Pause campaigns** with no revenue after a fixed spend limit and move budget to proven winners. |
+| **Audience & Budget Control** | - **Lookalike** takes **38.9%** of spend, more than **Retargeting (27.0%)**. Only **83%** of budget was used (**~82M unused**), and on the same day many campaigns sit **below 50%** of budget while others go **above 100%**. | - **Increase Retargeting budget** for warm audiences.<br>- Run a **weekly budget review**, move unused budget to high-ROAS campaigns, and add an **alert for campaigns over 100%**. |
+| **Product Portfolio** | - **Váy Chiết Eo Ôm** has the highest ROAS (**~22**) on only **~12M** spend. **Váy Chiết Eo Xoè** and **Áo Tách Set** take **~58%** of ad spend at average ROAS (**~8**). **Áo Tách Set** is below break-even (gap **−1.24**) and gets **~83%** of revenue from ads. | - **Scale Váy Chiết Eo Ôm** and **Váy Suông Xoè** gradually.<br>- **Fix Áo Tách Set** by raising price, bundling, or cutting product cost.<br>- **Reduce spend** on low-ROAS categories (**Set Váy Áo, Quần Tách Set**). |
+| **Customer & Loyalty** | - **Membership** customers generate most revenue in every category, while **VIP tiers** (Diamond, Gold, Platinum, Silver) contribute very little. | - Build a **loyalty program** with tier-based offers and exclusive drops to move Members up tiers.<br>- **Retarget past buyers** to increase repeat purchases at a lower cost. |
+
