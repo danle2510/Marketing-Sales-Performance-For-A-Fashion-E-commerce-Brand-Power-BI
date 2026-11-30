@@ -4,6 +4,7 @@
 **Date:** November 2026
 **Tools Used:** Power BI
 
+<img width="2560" height="1440" alt="Cover_Banner_v3" src="https://github.com/user-attachments/assets/10de6505-15ee-48a2-bae8-e3399df7939c" />
 
 
 ---
@@ -105,20 +106,27 @@ This project analyzes the sales and Facebook ads data of a Vietnamese fashion br
 | dim_product | fact_order | Product ID |
 | dim_date | fact_mkt_camp_by_sku, fact_order | Date |
 
+
+<img width="1030" height="747" alt="image" src="https://github.com/user-attachments/assets/f16fb991-0eca-435c-8960-132c88be0dd9" />
+
+
 ---
 
 ## 🧠 Design Thinking Process
 
 ### 1️⃣ Empathize
 
+<img width="2400" height="1000" alt="01_empathize_stakeholders" src="https://github.com/user-attachments/assets/eabb04f2-c374-42a9-a384-ffd89ca26f0e" />    <img width="2400" height="1376" alt="02_empathize_business_questions" src="https://github.com/user-attachments/assets/276b54d6-5aa1-44b2-af9a-a686a8920623" />     <img width="2400" height="998" alt="03_empathize_data_measures" src="https://github.com/user-attachments/assets/d9a20306-f249-4eac-9b7d-7941a7f4e3ee" />
+
 
 ### 2️⃣ Define point of view
+
+<img width="2400" height="1074" alt="04_define_pov" src="https://github.com/user-attachments/assets/c7c5100a-c4ff-454d-9f7a-104ebf99fd28" />
 
 
 ### 3️⃣ Ideate
 
-
-### 4️⃣ Prototype and review
+<img width="2400" height="984" alt="05_ideate_layers" src="https://github.com/user-attachments/assets/f8d61648-3a9c-4847-a223-50b0a98d9b6a" />
 
 
 ---
@@ -128,6 +136,8 @@ This project analyzes the sales and Facebook ads data of a Vietnamese fashion br
 ### 🔍 Dashboard Preview
 
 ### I. Overview
+
+<img width="1421" height="800" alt="image" src="https://github.com/user-attachments/assets/f3383f9b-2457-4265-86f5-ef6fe01a02eb" />
 
 
 ### 📌 Key Findings:
@@ -139,6 +149,8 @@ This project analyzes the sales and Facebook ads data of a Vietnamese fashion br
 
 ### II. Campaign Analysis
 
+<img width="1422" height="797" alt="image" src="https://github.com/user-attachments/assets/9214aa81-99bc-4244-b887-cf180cad4dbf" />
+
 
 ### 📌 Key Findings:
 1. **CPM 77.1K, Cost per Comment + Inbox 34.5K** → each customer conversation costs ~34K.
@@ -148,6 +160,8 @@ This project analyzes the sales and Facebook ads data of a Vietnamese fashion br
 5. **Many campaigns use <50% of budget while others go >100%** → no clear budget rule.
 
 ### III. Product Analysis
+
+<img width="1422" height="801" alt="image" src="https://github.com/user-attachments/assets/202310e8-3f4e-4f37-8265-e49710f621cf" />
 
 
 ### 📌 Key Findings:
